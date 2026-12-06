@@ -253,7 +253,7 @@
             "Franchise Wins": 6
         },
         "Alpha Acers": {
-            "Total Points": 11425.0,
+            "Total Points": 11439.0,
             "Franchise Points": 450,
             "Match 1 - Hyderabad vs Mumbai": 0.0,
             "Match 2 - Chandigarh vs Baroda": -10.0,
@@ -375,7 +375,7 @@
             "Match 122 - Baroda vs Vidarbha": 266.0,
             "Match 123 - Rajasthan vs Mumbai": 24.0,
             "Match 124 - Delhi vs Kerala": 344.0,
-            "Match 125 - Baroda vs Andhra": 224.0,
+            "Match 125 - Baroda vs Andhra": 238.0,
             "Franchise Wins": 3
         },
         "Tormented Titans": {
@@ -1631,14 +1631,14 @@
             "Match 124 - Delhi vs Kerala": 0
         },
         "Rasikh Salam Dar": {
-            "Total Points": 1164,
+            "Total Points": 1178,
             "Match 2 - Chandigarh vs Baroda": -10,
             "Match 27 - Mizoram vs Baroda": 35,
             "Match 41 - Uttar Pradesh vs Baroda": 130,
             "Match 64 - Rajasthan vs Baroda": 219,
             "Match 72 - Bengal vs Baroda": 22,
             "Match 96 - Jharkhand vs Baroda": 240,
-            "Match 125 - Baroda vs Andhra": 164,
+            "Match 125 - Baroda vs Andhra": 178,
             "Match 116 - Baroda vs Delhi": 65,
             "Match 118 - Baroda vs Kerala": 84,
             "Match 122 - Baroda vs Vidarbha": 215,
@@ -2003,14 +2003,14 @@
             "Match 123 - Rajasthan vs Mumbai": 0
         },
         "Krunal Pandya": {
-            "Total Points": 1052,
+            "Total Points": 1069,
             "Match 2 - Chandigarh vs Baroda": 219,
             "Match 27 - Mizoram vs Baroda": 65,
             "Match 41 - Uttar Pradesh vs Baroda": 155,
             "Match 64 - Rajasthan vs Baroda": 105,
             "Match 72 - Bengal vs Baroda": 141,
             "Match 96 - Jharkhand vs Baroda": 142,
-            "Match 125 - Baroda vs Andhra": 74,
+            "Match 125 - Baroda vs Andhra": 91,
             "Match 116 - Baroda vs Delhi": 20,
             "Match 118 - Baroda vs Kerala": 111,
             "Match 122 - Baroda vs Vidarbha": 20,
@@ -336541,7 +336541,7 @@
             "Maidens Points": 0,
             "Wickets": 1,
             "Wicket Points": 30,
-            "Economy": 4.0,
+            "Economy": 4.33,
             "Economy Points": 35,
             "Bowled Wickets": 0,
             "Bowled Wickets Points": 0,
@@ -336855,17 +336855,17 @@
             "Second Runout Points": 0
         },
         "Krunal Pandya": {
-            "Player Points": 74,
+            "Player Points": 91,
             "Man of the Match": 0,
             "Role": "AR",
-            "Player Batting Points": 4,
-            "Runs": 4,
-            "Runs Points": 4,
-            "Fours": 0,
-            "Fours Points": 0,
+            "Player Batting Points": 21,
+            "Runs": 17,
+            "Runs Points": 17,
+            "Fours": 2,
+            "Fours Points": 4,
             "Sixes": 0,
             "Sixes Points": 0,
-            "Strike Rate": 57.14,
+            "Strike Rate": 100.0,
             "Strike Rate Points": 0,
             "Duck Points": 0,
             "Batting Milestone Points": 0,
@@ -336985,7 +336985,7 @@
             "Maidens Points": 0,
             "Wickets": 0,
             "Wicket Points": 0,
-            "Economy": 7.33,
+            "Economy": 7.83,
             "Economy Points": 20,
             "Bowled Wickets": 0,
             "Bowled Wickets Points": 0,
@@ -337003,17 +337003,17 @@
             "Second Runout Points": 0
         },
         "Rasikh Salam Dar": {
-            "Player Points": 164,
+            "Player Points": 178,
             "Man of the Match": 0,
             "Role": "BOWL",
-            "Player Batting Points": 54,
-            "Runs": 29,
-            "Runs Points": 29,
+            "Player Batting Points": 68,
+            "Runs": 40,
+            "Runs Points": 40,
             "Fours": 1,
             "Fours Points": 2,
-            "Sixes": 1,
-            "Sixes Points": 3,
-            "Strike Rate": 131.82,
+            "Sixes": 2,
+            "Sixes Points": 6,
+            "Strike Rate": 137.93,
             "Strike Rate Points": 20,
             "Duck Points": 0,
             "Batting Milestone Points": 0,
@@ -337133,7 +337133,7 @@
             "Maidens Points": 0,
             "Wickets": 0,
             "Wicket Points": 0,
-            "Economy": 11.5,
+            "Economy": 11.67,
             "Economy Points": -10,
             "Bowled Wickets": 0,
             "Bowled Wickets Points": 0,
@@ -338581,7 +338581,7 @@
             "Rasikh Salam Dar": 0.0
         },
         "Alpha Acers": {
-            "Total Points": 224.0,
+            "Total Points": 238.0,
             "Booster": "None",
             "Anukul Roy": 0.0,
             "Harpreet Brar": 0.0,
@@ -338782,7 +338782,7 @@
             "Narayan Jagadeesan": 0.0,
             "Priyansh Arya": 0.0,
             "Robin Minz": 0.0,
-            "Rasikh Salam Dar": 164.0
+            "Rasikh Salam Dar": 178.0
         }
     },
     "Match 113 - Rajasthan vs Punjab - Points Breakdown": {
