@@ -127,7 +127,7 @@
             "Franchise Wins": 6
         },
         "Alpha Acers": {
-            "Total Points": 11509.0,
+            "Total Points": 11528.0,
             "Franchise Points": 450,
             "Match 1 - Hyderabad vs Mumbai": 0.0,
             "Match 2 - Chandigarh vs Baroda": -10.0,
@@ -249,7 +249,7 @@
             "Match 122 - Baroda vs Vidarbha": 266.0,
             "Match 123 - Rajasthan vs Mumbai": 24.0,
             "Match 124 - Delhi vs Kerala": 344.0,
-            "Match 125 - Baroda vs Andhra": 308.0,
+            "Match 125 - Baroda vs Andhra": 327.0,
             "Franchise Wins": 3
         },
         "Night Watchmen": {
@@ -1259,14 +1259,14 @@
             "Match 124 - Delhi vs Kerala": 0
         },
         "Rasikh Salam Dar": {
-            "Total Points": 1243,
+            "Total Points": 1262,
             "Match 2 - Chandigarh vs Baroda": -10,
             "Match 27 - Mizoram vs Baroda": 35,
             "Match 41 - Uttar Pradesh vs Baroda": 130,
             "Match 64 - Rajasthan vs Baroda": 219,
             "Match 72 - Bengal vs Baroda": 22,
             "Match 96 - Jharkhand vs Baroda": 240,
-            "Match 125 - Baroda vs Andhra": 243,
+            "Match 125 - Baroda vs Andhra": 262,
             "Match 116 - Baroda vs Delhi": 65,
             "Match 118 - Baroda vs Kerala": 84,
             "Match 122 - Baroda vs Vidarbha": 215,
@@ -336430,7 +336430,7 @@
             "Maidens Points": 0,
             "Wickets": 1,
             "Wicket Points": 30,
-            "Economy": 11.29,
+            "Economy": 12.67,
             "Economy Points": -10,
             "Bowled Wickets": 0,
             "Bowled Wickets Points": 0,
@@ -337003,18 +337003,18 @@
             "Second Runout Points": 0
         },
         "Rasikh Salam Dar": {
-            "Player Points": 243,
+            "Player Points": 262,
             "Man of the Match": 0,
             "Role": "BOWL",
-            "Player Batting Points": 133,
-            "Runs": 61,
-            "Runs Points": 61,
+            "Player Batting Points": 152,
+            "Runs": 67,
+            "Runs Points": 67,
             "Fours": 4,
             "Fours Points": 8,
-            "Sixes": 3,
-            "Sixes Points": 9,
-            "Strike Rate": 174.29,
-            "Strike Rate Points": 30,
+            "Sixes": 4,
+            "Sixes Points": 12,
+            "Strike Rate": 186.11,
+            "Strike Rate Points": 40,
             "Duck Points": 0,
             "Batting Milestone Points": 25,
             "Player Bowling Points": 90,
@@ -338581,7 +338581,7 @@
             "Rasikh Salam Dar": 0.0
         },
         "Alpha Acers": {
-            "Total Points": 308.0,
+            "Total Points": 327.0,
             "Booster": "None",
             "Anukul Roy": 0.0,
             "Harpreet Brar": 0.0,
@@ -338782,7 +338782,7 @@
             "Narayan Jagadeesan": 0.0,
             "Priyansh Arya": 0.0,
             "Robin Minz": 0.0,
-            "Rasikh Salam Dar": 243.0
+            "Rasikh Salam Dar": 262.0
         }
     },
     "Match 113 - Rajasthan vs Punjab - Points Breakdown": {
