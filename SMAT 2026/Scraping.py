@@ -2870,7 +2870,7 @@ class Series:
     def _stage_of(match):
         desc = str(match.get("match_desc") or "").strip().lower()
 
-        if desc.startswith("super league"):
+        if "super league" in desc:
             return "super_league"
 
         if desc == "final":
